@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/professional-banner.jpg" alt="Praveen Chakravarthy — Senior Software III at HCLSoftware, AI Engineering, Applied Research, and NeuroAtlas AI" width="100%" />
+  <img src="assets/professional-banner.jpg" alt="Praveen Chakravarthy Bhallamudi — Senior Software III at HCLSoftware, AI Engineering, Applied Research, and NeuroAtlas AI" width="100%" />
 </p>
 
-<h1 align="center">Praveen Chakravarthy | AI Engineering &amp; Research Portfolio</h1>
+<h1 align="center">Praveen Chakravarthy Bhallamudi | AI Engineering &amp; Research Portfolio</h1>
 
 <p align="center">
   <strong>Senior Software III at HCLSoftware · AI/ML Engineer · Applied Researcher · Founder of NeuroAtlas AI</strong>
@@ -12,6 +12,7 @@
   <a href="https://neuroatlasai.in/">NeuroAtlas AI</a> ·
   <a href="https://www.linkedin.com/in/praveen-chakravarthy-b9748195/">LinkedIn</a> ·
   <a href="https://www.youtube.com/@chakravarthypraveen">YouTube</a> ·
+  <a href="https://neuroatlasai.in/about">Founder profile &amp; photograph</a> ·
   <a href="https://neuroatlasai.in/about#research-records">Publications &amp; patents</a>
 </p>
 
@@ -19,7 +20,7 @@
 
 ## About me
 
-I'm a Senior Software III at HCLSoftware, based in Hyderabad, India, with nine years of professional software engineering experience. My work and research interests span **machine learning, computer vision, large language models, retrieval-augmented generation, and agentic AI**.
+I'm **Praveen Chakravarthy Bhallamudi**, also known professionally as **Praveen Chakravarthy**. I'm a Senior Software III at HCLSoftware, based in Hyderabad, India, with nine years of professional software engineering experience. My work and research interests span **machine learning, computer vision, large language models, retrieval-augmented generation, and agentic AI**.
 
 I enjoy going beyond model APIs: understanding the architecture, implementing training pipelines, evaluating their behavior, and turning ideas from research into practical software. I also share what I learn through notebooks, projects, and educational content.
 
@@ -51,7 +52,7 @@ My [LinkedIn profile](https://www.linkedin.com/in/praveen-chakravarthy-b9748195/
 
 | Learning | Research | Projects | Interview preparation |
 |:--|:--|:--|:--|
-| 249 lessons and Jupyter notebooks | 31+ research-paper studies | 8 guided projects | 270 Q&A |
+| 249 lessons and Jupyter notebooks | 34+ research-paper studies | 8 guided projects | 270 Q&A |
 | [Explore the platform](https://neuroatlasai.in/) | [Research Lab](https://neuroatlasai.in/research) | [Real-world projects](https://neuroatlasai.in/projects) | [Practice questions](https://neuroatlasai.in/interview) |
 
 The platform connects architectures and mathematical concepts to original educational Python and PyTorch implementations. I am continually expanding its research and engineering content, with a focus on reproducible local workflows.
