@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.png" alt="Praveen Chakravarthy — AI Engineering, Applied Research, and NeuroAtlas AI" width="100%" />
+  <img src="assets/professional-banner.jpg" alt="Praveen Chakravarthy — Senior Software III at HCLSoftware, AI Engineering, Applied Research, and NeuroAtlas AI" width="100%" />
 </p>
 
 <h1 align="center">Praveen Chakravarthy | AI Engineering &amp; Research Portfolio</h1>
