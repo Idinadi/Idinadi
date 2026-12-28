@@ -2,10 +2,10 @@
   <img src="assets/profile-banner.png" alt="Praveen Chakravarthy — AI Engineering, Applied Research, and NeuroAtlas AI" width="100%" />
 </p>
 
-<h1 align="center">Hi, I'm Praveen Chakravarthy 👋</h1>
+<h1 align="center">Praveen Chakravarthy | AI Engineering &amp; Research Portfolio</h1>
 
 <p align="center">
-  <strong>Senior Software Engineer · AI/ML Engineer · Applied Researcher · Founder of NeuroAtlas AI</strong>
+  <strong>Senior Software III at HCLSoftware · AI/ML Engineer · Applied Researcher · Founder of NeuroAtlas AI</strong>
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 
 ## About me
 
-I'm a Senior Software Engineer at HCLTech, based in Hyderabad, India, with nine years of software engineering experience. My work and research interests span **machine learning, computer vision, large language models, retrieval-augmented generation, and agentic AI**.
+I'm a Senior Software III at HCLSoftware, based in Hyderabad, India, with nine years of professional software engineering experience. My work and research interests span **machine learning, computer vision, large language models, retrieval-augmented generation, and agentic AI**.
 
 I enjoy going beyond model APIs: understanding the architecture, implementing training pipelines, evaluating their behavior, and turning ideas from research into practical software. I also share what I learn through notebooks, projects, and educational content.
 
@@ -27,6 +27,23 @@ I enjoy going beyond model APIs: understanding the architecture, implementing tr
 - **Research:** Explore efficient neural architectures, retrieval systems, foundation models, and reliable AI agents.
 - **Teaching:** Translate research papers into understandable mathematical explanations and hands-on implementations.
 - **Innovation:** Named co-inventor on a published international patent application family.
+
+## Professional experience
+
+| Role | Organization |
+|:--|:--|
+| **Senior Software III** (current) | **HCLSoftware** |
+| **Founder** | [NeuroAtlas AI](https://neuroatlasai.in/) |
+
+**9 years of software engineering experience**, with technical experience and interests across:
+
+- **Applied AI and machine learning:** Data preparation, neural network architectures, model training, validation, and inference.
+- **Computer vision:** Image classification, object detection, segmentation, and visual evaluation.
+- **Generative AI and NLP:** Transformer architectures, language-model fine-tuning, document understanding, and retrieval-augmented generation.
+- **Agentic AI:** Tool-connected workflows, memory, hybrid retrieval, reranking, and secure tool calling.
+- **Software engineering:** Python, backend APIs, containerized applications, and deployment workflows.
+
+My [LinkedIn profile](https://www.linkedin.com/in/praveen-chakravarthy-b9748195/) provides further professional background.
 
 ## Featured: NeuroAtlas AI
 
